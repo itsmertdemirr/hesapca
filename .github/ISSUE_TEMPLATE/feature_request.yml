@@ -1,0 +1,19 @@
+name: Özellik isteği
+description: Ürünü geliştirecek yeni bir fikir önerin.
+title: "feat: "
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: Problem
+      description: Hangi kullanıcı problemini çözmek istiyorsunuz?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Önerilen çözüm
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Alternatifler

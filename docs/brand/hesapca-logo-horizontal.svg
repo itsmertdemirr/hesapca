@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="560" viewBox="0 0 1800 560">
+<defs>
+  <linearGradient id="card" x1="0" y1="0" x2="1800" y2="560"><stop stop-color="#111C33"/><stop offset="1" stop-color="#07101F"/></linearGradient>
+  <linearGradient id="accent" x1="150" y1="390" x2="420" y2="155" gradientUnits="userSpaceOnUse"><stop stop-color="#2DD4BF"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+</defs>
+<rect x="8" y="8" width="1784" height="544" rx="92" fill="url(#card)"/>
+<circle cx="1600" cy="120" r="230" fill="#38BDF8" opacity=".06"/>
+<circle cx="110" cy="520" r="240" fill="#2DD4BF" opacity=".05"/>
+<rect x="34" y="34" width="492" height="492" rx="124" fill="#0B1220" stroke="#263B5D" stroke-width="4"/>
+<g transform="translate(24 24) scale(.5)"><rect x="250" y="222" width="142" height="580" rx="60" fill="#F8FAFC"/><rect x="632" y="222" width="142" height="580" rx="60" fill="#F8FAFC"/><rect x="332" y="452" width="360" height="120" rx="54" fill="#F8FAFC"/><path d="M302 685 L430 580 L535 634 L704 430" fill="none" stroke="url(#accent)" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/><path d="M645 421 L722 405 L711 483" fill="none" stroke="#38BDF8" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="620" y="275" fill="#F8FAFC" font-family="DejaVu Sans, Arial, sans-serif" font-size="170" font-weight="800">Hesapça</text>
+<text x="630" y="385" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="54" font-weight="500">Ön muhasebe, cebinde.</text>
+</svg>

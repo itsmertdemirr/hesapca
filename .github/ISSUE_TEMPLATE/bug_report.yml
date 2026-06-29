@@ -1,0 +1,31 @@
+name: Hata bildirimi
+description: Tekrarlanabilir bir uygulama hatası bildirin.
+title: "bug: "
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: Hata özeti
+      description: Ne oldu, ne olmasını bekliyordunuz?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Yeniden üretme adımları
+      placeholder: "1. ...\n2. ...\n3. ..."
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Uygulama sürümü
+      placeholder: 0.2.7+9
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Cihaz ve Android/iOS sürümü
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Log veya ekran görüntüsü
