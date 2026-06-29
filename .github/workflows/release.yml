@@ -65,7 +65,7 @@ jobs:
         run: tar -czf hesapca-symbols.tar.gz -C build symbols
 
       - name: Upload release artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: hesapca-android-release
           path: |
